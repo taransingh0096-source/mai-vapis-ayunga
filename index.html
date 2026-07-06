@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Main Vaapas Aaunga</title>
+
+    <link rel="stylesheet" href="style2.css">
+</head>
+
+<body>
+
+    <!-- SCREEN 1 -->
+
+    <div id="landing">
+
+    <img src="dil1.png" class="poster">
+
+    <!-- Title -->
+    <div class="landing-text">
+        <h2>Main Vaapas Aaunga</h2>
+        <h3>✦ A Suitcase Full of Memories ✦</h3>
+    </div>
+
+    <button id="openBtn" onclick="openExperience()">
+        Open The Suitcase
+    </button>
+
+</div>
+
+    <!-- SCREEN 2 -->
+
+    <div id="experience">
+
+        <h1>Main Vaapas Aaunga</h1>
+
+        <div class="suitcase-container">
+
+            <img src="suitcase.png"
+            class="suitcase-img"
+            onclick="openSuitcase()">
+
+        </div>
+
+        <div id="memories">
+
+    <div class="memory"
+        onclick="showImage('jiya.jpeg','A moment frozen in time.')">
+        Photo
+    </div>
+
+    <div class="memory"
+        onclick="showImage('letter.png','Words that were never forgotten.')">
+        Letter
+    </div>
+
+    <div class="memory"
+        onclick="showImage('map.png','Borders were drawn. But memories remained.')">
+        Map
+    </div>
+
+    <div class="memory"
+        onclick="showImage('key.png','The journey began where home was left behind.')">
+        Journey
+    </div>
+
+    <div class="memory"
+        onclick="showImage('Jhumka.png','A jhumka that waited with her.')">
+        Jhumka
+    </div>
+
+    <div class="memory"
+    onclick="showImage('kinu.png','78 years later,still waiting for her.')">
+    78 Years
+</div>
+
+</div>
+
+    <!-- IMAGE POPUP -->
+
+    <div id="imagePopup">
+
+        <div class="popup-content">
+
+            <span class="closeBtn" onclick="closePopup()">
+                ✖
+            </span>
+
+            <img id="popupImg">
+
+            <p id="popupText"></p>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
